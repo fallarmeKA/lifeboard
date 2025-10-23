@@ -50,7 +50,7 @@ function Home() {
           className="mb-8"
         >
           <h1 className="text-4xl font-bold text-foreground mb-1">
-            LifeBoard
+            MyPanel
           </h1>
           <p className="text-muted-foreground">Your Personal Workspace</p>
         </motion.div>
